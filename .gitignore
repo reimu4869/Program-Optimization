@@ -1,0 +1,4 @@
+*.o
+*_trash.cpp
+*.txt
+bitmap.hpp
